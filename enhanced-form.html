@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF -8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Sunny Day Feedback Form</title>
+    </head>
+    <body>
+        <header>
+            <h1>Sunny Day Feedback Form</h1>
+            <p>We appreciate your input. Please complete the form</p>
+            </header>
+        
+            <main>
+                <section>
+                <h2>Reasons to Love Sunny Days</h2>
+                <ul>
+                    <li>Perfect for outdoor adventures and picincs. </li> <br>
+                    <li>Brightens your mood instanly. </li> <br>
+                    <li>Great weather for taking photos. </li> <br>
+                    <li>Ideal for enjoying your favorite ice cream. </li>
+                </ul>
+                </section>
+
+                <section>
+                <h2>Sunny Day Activities</h2>
+                <table border="1" cellpadding="5" cellspacing="o" >
+                    <thead>
+                        <tr>
+                            <th>Activity</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Picnic in the Park</td>
+                            <td>Enjoy a meal outdoors with friends</td>
+                        </tr>
+                        <tr>
+                            <td>Beach Volleyball</td>
+                            <td>Play a fun and active game by the shore</td>
+                        </tr>
+                        <tr>
+                            <td>Photography Walk</td>
+                            <td>Capture the bright colors and sunny moments</td>
+                        </tr>
+                    </tbody>
+                </table>
+                </section>
+
+                <section>
+                    <h2>Sunny Day Image</h2>
+                    <img src="https://render.fineartamerica.com/images/images-profile-flow/400/images/artworkimages/mediumlarge/2/tropical-beach-at-maldives-island-ari-jan-wlodarczyk.jpg"
+                    
+                </section>
+
+                <section>
+                    <h2>Your Perfect Sunny Day Info</h2>
+                    <p>Tell us a little about yourself so we can plan the perfect sunshine-filled experience just for you !</p> 
+
+                    <form action="#" method="post" novalidate>
+                        <label> Full Name: <sup>*</sup></label><br />
+                        <input type="text" id="name" name="name" required minlength="2" maxlength="50" placeholder="John Doe" autocomplete="name" /><br /><br />
+                         
+                        <label>Email: <sup>*</sup></label><br />
+                        <input type="email" 1d="email" name="email" required placeholder="john.doe@example.com" autocomplete="email" /><br /><br />
+
+                        <label>Password: <sup>*</sup></label><br />
+                        <input type="password" id="password" name="password" required minlength="8" placeholder="Create a password" autocomplete="new-password" /><br /><br />
+
+                        <label>Date of Birth: <sup>*</sup></label><br />
+                        <input type="date" id="dob" name="dob" required max="YYYY-MM-DD" /><br /><br />
+
+                        <fieldset>
+                            <legend>What's Your Sunshine Style? <sup>*</sup></legend>
+                            <input type="radio" id="female" name="gender" value="female" required />
+                            <label>Female</label><br />
+                            <input type="radio" id="male" name="gender" value="male" />
+                            <label>Male</label><br />
+                            <input type="radio" id="other" name="gender" value="other" />
+                            <label>Other</label><br />
+                        </fieldset><br />
+
+                        <label>Favorite Sunny Colour</label><br />
+                        <input type="colour" id="colour" name="colour" value="Yellow" /><br /><br />
+
+                        <label>Phone Number:</label><br />
+                        <input type="tel" id="Phone" name="Phone" placeholder="+234-000-000-0000" /><br /><br />
+
+                        <label>Sunshine Club ID (readonly):</label><br />
+                        <input type="text" id="memberId" name="memberId" value="SUN123456" readonly /><br /><br />
+
+                        <label>Where Do You Enjoy the Sun? <sup>*</sup></label><br />
+                        <select id="country" name="country" required autocomplete="country">
+                            <option value="" disabled selected> Select your country</option>
+                            <option value="usa">United States</option>
+                            <option value="canada">Canada</option>
+                            <option value="uk">United Kingdom</option>
+                            <option value="austrialia">Austrialia</option>
+                            <option value="other">Other</option>
+                        </select><br /><br />
+
+                        <label>Your Favourite Sunny Memory:</label><br />
+                        <textarea id="comments" name="comments" rows="4" placeholder="Tell us about a sunny day you'll never forget"></textarea><br /><br />
+
+                        <button type="submit">Submit</button>
+
+
+                    </form>
+                </section>
+                
+
+            </main>
+    </body>
+</html>
